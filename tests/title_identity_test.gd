@@ -16,10 +16,12 @@ func _run() -> void:
 
 	var credits: Control = title.get_node("%CreditsContainer")
 	var team: Label = credits.get_node("TabContainer/Team")
+	var footer: Label = title.get_node("CanvasLayer/Control/MobilePortCredit")
 
 	_check("credits tersembunyi di awal", not credits.visible)
 	_check("nama Reffki ada di credits", team.text.contains("Reffki Andrea Pratama"))
 	_check("handle GitHub ada di credits", team.text.contains("ReffkiAndreaPratama"))
+	_check("footer identitas tampil di menu", footer.visible and footer.text.contains("Reffki Andrea Pratama"))
 
 	title._on_credits_pressed()
 	_check("credits bisa dibuka", credits.visible)
