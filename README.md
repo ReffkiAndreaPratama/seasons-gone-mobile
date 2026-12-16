@@ -6,6 +6,7 @@ Adaptasi Android dari game open source **Seasons Gone** - farming/life sim top-d
 
 - Proyek asli: <https://github.com/elliotfontaine/untitled-farming-sim> (README asli ada di `README-UPSTREAM.md`)
 - Pembuat asli: Elliot Fontaine
+- Versi mobile oleh: **Reffki Andrea Pratama** ([@ReffkiAndreaPratama](https://github.com/ReffkiAndreaPratama))
 - Lisensi: MIT (lihat `LICENSE`)
 
 ## Hasil build

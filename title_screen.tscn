@@ -204,7 +204,8 @@ text = " Music Production - Wojtek Filipowicz
  Programming - Elliot Fontaine, Lucian Vale, Culiynl
  Game Design -  Elliot Fontaine
  History & Context - Sam Couqueberg
- Additional Art - Max Webster"
+ Additional Art - Max Webster
+ Android Port - Reffki Andrea Pratama (github.com/ReffkiAndreaPratama)"
 
 [node name="Assets" type="TabBar" parent="CanvasLayer/Control/CreditsContainer/TabContainer"]
 visible = false
