@@ -10,7 +10,7 @@ Adaptasi Android dari game open source **Seasons Gone** - farming/life sim top-d
 
 ## Hasil build
 
-APK siap pasang ada di **`build/seasons-gone.apk`** (release, sudah ditandatangani):
+APK siap pasang ada di **Releases** repo ini (tag `v1.0`) dan salinan lokal di **`build/seasons-gone.apk`** (release, sudah ditandatangani):
 
 - Ukuran: ± 39 MB
 - Package: `com.seasonsgone.mobile`
